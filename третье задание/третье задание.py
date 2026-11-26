@@ -1,5 +1,5 @@
-book1 = open(r"C:\Users\Мимино\Downloads\Мастер и Маргарита.txt", encoding="utf-8").read().lower()
-book2 = open(r"C:\Users\Мимино\Downloads\Древний 2 - Корпорация.txt", encoding="utf-8").read().lower()
+book1 = open("Мастер и Маргарита.txt", encoding="utf-8").read().lower()
+book2 = open("Древний 2 - Корпорация.txt", encoding="utf-8").read().lower()
 
 pairs1 = [book1[k] + book1[k + 1] for k in range(len(book1) - 1)]
 pairs2 = [book2[k] + book2[k + 1] for k in range(len(book2) - 1)]
